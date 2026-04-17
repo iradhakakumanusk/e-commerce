@@ -1,0 +1,21 @@
+{
+    "version": "1.0.0",
+    "info": {
+        "title": "E-commerce Backend API",
+        "description": "E-commerce .NET backend service with real-time order notifications and customer support chat",
+        "contact": {
+            "name": "Your Name",
+            "url": "https://github.com/yourusername"
+        }
+    },
+    "servers": [
+        {
+            "url": "http://localhost:5000",
+            "description": "Development server"
+        },
+        {
+            "url": "https://localhost:5001",
+            "description": "Development server (HTTPS)"
+        }
+    ]
+}
